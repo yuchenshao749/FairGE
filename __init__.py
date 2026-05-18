@@ -1,0 +1,1 @@
+"""FairGE training package."""

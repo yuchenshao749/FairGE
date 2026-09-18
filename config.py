@@ -7,8 +7,8 @@ SEX_COL = "sex"
 PATH_COL = "Path"
 LABEL_COL = "dx"
 
-MALIGNANT = {"akiec", "mel"}
-BENIGN = {"bcc", "bkl", "df", "nv", "vasc"}
+MALIGNANT = {"akiec", "bcc", "mel"}
+BENIGN = {"bkl", "df", "nv", "vasc"}
 BIN_CLASS_NAMES = ["benign", "malignant"]
 
 SEED = 45
